@@ -4,7 +4,7 @@
 
 ***
 ### Časovne ovire
-[Časovne ovire izvedbe](https://github.com/PeroPero1337/EVloga/wiki/%C4%8Casovne-ovire-izvedbe)
+* [Časovne ovire izvedbe](https://github.com/PeroPero1337/EVloga/wiki/%C4%8Casovne-ovire-izvedbe)
 
 ***
 
