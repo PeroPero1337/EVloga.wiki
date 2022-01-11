@@ -1,6 +1,7 @@
 ### Ideje projekta
+* [Predstavitev področja in obstoječih rešitev](https://github.com/PeroPero1337/EVloga/wiki/Predstavitev-podro%C4%8Dja-in-obstoje%C4%8Dih-re%C5%A1itev)
 * [vloge za oprostitev plačila socialnovarstvenih storitev](https://github.com/PeroPero1337/EVloga)
-* [Predstavitev področja in obstoječih rešitev](https://github.com/PeroPero1337/EVloga)
+
 ***
 ### Uporabne povezave
 * [EUprava](https://e-uprava.gov.si/)
