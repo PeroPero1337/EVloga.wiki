@@ -13,6 +13,6 @@ Z sodelovanjem na našem projektu lahko:
 Zelo bomo veseli bomo vaših prispevkov, saj želimo da je uporabniška izkušnja in delovanje naše rešitve učinkovita in zadovoljiva vsem.
 
 ### Uporabne povezave
-[EUprava](https://e-uprava.gov.si/)
-[Finančna Uprava Republike Slovenija](https://www.fu.gov.si/)
+* [EUprava](https://e-uprava.gov.si/)
+* [Finančna Uprava Republike Slovenija](https://www.fu.gov.si/)
 
