@@ -14,4 +14,4 @@
 
 ***
 ### Osebni projekt (neskladno z nalogo)
-[TicTacToe](https://github.com/PeroPero1337/TicTacToe)
+* [TicTacToe](https://github.com/PeroPero1337/TicTacToe)
