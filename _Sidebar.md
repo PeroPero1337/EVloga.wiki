@@ -3,6 +3,11 @@
 * [vloge za oprostitev plačila socialnovarstvenih storitev](https://github.com/PeroPero1337/EVloga/wiki/vloge-za-oprostitev-pla%C4%8Dila-socialnovarstvenih-storitev)
 
 ***
+### Časovne ovire
+
+
+***
+
 ### Uporabne povezave
 * [EUprava](https://e-uprava.gov.si/)
 * [Finančna Uprava Republike Slovenija](https://www.fu.gov.si/)
