@@ -1,5 +1,5 @@
-### Ideja projekta
-* [Predstavitev ideje](https://github.com/PeroPero1337/EVloga)
+### Ideje projekta
+* [vloge za oprostitev plačila socialnovarstvenih storitev](https://github.com/PeroPero1337/EVloga)
 
 ***
 ### Uporabne povezave
