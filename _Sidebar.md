@@ -11,3 +11,7 @@
 ### Uporabne povezave
 * [EUprava](https://e-uprava.gov.si/)
 * [Finančna Uprava Republike Slovenija](https://www.fu.gov.si/)
+
+***
+### Osebni projekt (neskladno z nalogo)
+[TicTacToe](https://github.com/PeroPero1337/TicTacToe)
